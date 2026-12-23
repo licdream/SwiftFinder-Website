@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 530" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#77aff1"/><stop offset=".36" stop-color="#c0dffb"/><stop offset=".6" stop-color="#ffdec5"/><stop offset="1" stop-color="#ff994f"/></linearGradient>
+<linearGradient id="sea" x2=".1" y2="1"><stop stop-color="#ffc6a5"/><stop offset=".22" stop-color="#ada7c1"/><stop offset="1" stop-color="#3867ae"/></linearGradient>
+<linearGradient id="ridge" x2=".25" y2="1"><stop stop-color="#8195c5"/><stop offset="1" stop-color="#44489d"/></linearGradient>
+<linearGradient id="land" x2="1" y2=".4"><stop stop-color="#2b2864"/><stop offset=".75" stop-color="#7164bc"/><stop offset="1" stop-color="#ff9d6f"/></linearGradient>
+<linearGradient id="sand" x2=".2" y2="1"><stop stop-color="#ffe6ab"/><stop offset=".24" stop-color="#ff9e64"/><stop offset=".8" stop-color="#eb5148"/><stop offset="1" stop-color="#a93a66"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset="1" stop-color="#ffb273" stop-opacity="0"/></radialGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.76" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0H1200V530H0z"/>
+<circle fill="url(#glow)" cx="975" cy="208" r="250"/><circle fill="#fff6d8" cx="975" cy="208" r="48"/>
+<path fill="#cbacc0" d="M0 229Q120 166 203 228T424 232L887 291Q997 281 1036 235T1200 135V326H0"/>
+<path fill="url(#ridge)" d="M0 126C104 145 112 253 240 257S378 307 453 322L825 314C937 307 983 253 1082 252Q1138 250 1200 186V367H0"/>
+<path fill="url(#sea)" d="M0 314H1200V530H0z"/>
+<path fill="#ffdfb2" opacity=".8" d="M844 317H1080L916 323L1067 328L939 335L1008 341L891 345L960 339L872 334L1007 328L914 327L993 320Z"/>
+<path fill="url(#land)" d="M0 185C79 202 91 293 225 302Q281 305 379 335L0 350ZM1200 234Q1140 300 1009 324L1200 336Z"/>
+<path fill="#272859" d="M0 244Q59 292 182 339L0 350Z"/>
+<path fill="url(#sand)" d="M1200 288C1096 315 1115 368 912 394C730 420 802 496 423 530H1200Z"/>
+<path fill="#cf4053" d="M1200 358Q1091 380 1051 456T790 530H1200Z"/>
+<path fill="url(#land)" d="M0 333C84 337 209 429 339 422S572 474 664 530H0Z"/>
+<path fill="#212657" d="M0 384Q117 414 210 472T484 530H0Z"/>
+<path fill="#121c42" d="M0 443Q83 438 206 530H0Z"/>
+<path fill="#532e65" d="M1200 438Q1094 444 968 530H1200Z"/>
+<path filter="url(#grain)" opacity=".09" d="M0 0H1200V530H0Z"/>
+</svg>

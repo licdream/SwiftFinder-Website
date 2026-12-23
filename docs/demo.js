@@ -1,0 +1,138 @@
+const el=id=>document.getElementById(id)
+const q=el('query'), tabs=[...document.querySelectorAll('.tabs button')]
+const paths=['Projects/demo-kit/src','Projects/demo-kit/client/src','Projects/demo-kit/server/src','Projects/demo-kit/packages/web/src','Projects/demo-kit/src/main.swift','Projects/demo-kit/client/src/index.html','Projects/demo-kit/server/src/server.js','Projects/demo-kit/packages/web/src/index.ts','Documents/demo-kit src.md','Documents/项目资料','Documents/项目资料/预算.pdf','Documents/项目资料/合同.pdf','Documents/Travel/Photos','Documents/Travel/Photos/Beach.jpg','Documents/Annual Report.pdf']
+const items=paths.map(path=>({path,name:path.split('/').pop(),dir:!path.includes('.')}))
+const historyStack=[]
+let english=false,scope=0,selected=0,results=[]
+const t=(zh,en)=>english?en:zh
+function button(label,action){
+  const b=document.createElement('button')
+  b.textContent=label
+  b.onclick=action
+  return b
+}
+function back(depth){
+  while(historyStack.length>depth){
+    const prev=historyStack.pop()
+    q.value=prev.query
+    selected=prev.index
+    scope=prev.scope
+  }
+  render()
+  q.focus()
+}
+function enter(i){
+  const item=results[i]
+  if(!item)return
+  selected=i
+  if(!item.dir){
+    render()
+    el('status').textContent='~/'+item.path
+    return
+  }
+  historyStack.push({item,query:q.value,index:i,scope})
+  selected=scope=0
+  q.value=''
+  render()
+  q.focus()
+}
+function render(){
+  const parent=historyStack.at(-1)?.item.path
+  const words=q.value.trim().toLowerCase().split(/\s+/)
+  results=items.filter(item=>{
+    if(scope && item.dir!==(scope===1))return false
+    if(parent && !item.path.startsWith(parent+'/'))return false
+    const path=item.path.slice(parent?parent.length+1:0).toLowerCase()
+    if(parent && !q.value && path.includes('/'))return false
+    let pos=0
+    return words.every((w,i)=>{
+      if(w.startsWith('ext:'))return !item.dir && path.endsWith('.'+w.slice(4))
+      if(w.startsWith('folder:'))return item.dir && item.name.toLowerCase().includes(w.slice(7))
+      if(w==='xmzl'||w==='xiangmuziliao')w='项目资料'
+      const found=path.indexOf(w,pos)
+      pos=found+w.length
+      return found>=0 && (i<words.length-1||item.name.toLowerCase().includes(w))
+    })
+  }).sort((a,b)=>Number(b.dir)-Number(a.dir))
+  if(selected>=results.length)selected=0
+  const crumb=el('crumb')
+  crumb.replaceChildren()
+  if(parent){
+    crumb.append(button(t('全部','All'),()=>back(0)))
+    historyStack.forEach((h,i)=>crumb.append('  ›  ',button(h.item.name,()=>back(i+1))))
+  }
+  tabs.forEach((tab,i)=>{tab.classList.toggle('active',scope===i);tab.setAttribute('aria-pressed',scope===i)})
+  const list=el('rows')
+  list.replaceChildren()
+  results.forEach((item,i)=>{
+    const row=button('',()=>enter(i))
+    row.className='row'+(selected===i?' selected':'')
+    const icon=document.createElement('i')
+    if(!item.dir)icon.className='file'
+    const text=document.createElement('span'),name=document.createElement('strong'),sub=document.createElement('small')
+    name.textContent=item.name
+    sub.textContent='~/'+item.path.slice(0,item.path.lastIndexOf('/'))
+    text.append(name,sub)
+    row.append(icon,text)
+    list.append(row)
+  })
+  if(!results.length)list.append(t('未找到示例，试试下方的搜索词。','No matches. Try an example below.'))
+  el('status').textContent=results.length+t(' 项',' results')
+  const row=list.children[selected]
+  if(row)list.scrollTop=Math.max(0,row.offsetTop-list.offsetTop-155)
+}
+function example(value){
+  historyStack.length=scope=selected=0
+  q.value=value
+  render()
+  q.focus({preventScroll:true})
+  q.select()
+}
+tabs.forEach((tab,i)=>tab.onclick=()=>{scope=i;selected=0;render();q.focus()})
+document.querySelectorAll('.examples button').forEach(b=>b.onclick=()=>example(b.textContent))
+q.oninput=()=>{selected=0;render()}
+q.onkeydown=e=>{
+  if(e.isComposing)return
+  if(['ArrowUp','ArrowDown'].includes(e.key)){
+    e.preventDefault()
+    selected=Math.min(Math.max(0,results.length-1),Math.max(0,selected+(e.key==='ArrowDown'?1:-1)))
+    render()
+  }else if(e.key==='Enter')enter(selected)
+  else if(e.key==='Backspace'&&!q.value&&historyStack.length){e.preventDefault();back(historyStack.length-1)}
+}
+el('try').onclick=()=>example('demo-kit src')
+let scene='finder'
+let playing=!window.matchMedia('(prefers-reduced-motion: reduce)').matches
+function walkthrough(){
+  const image=el('recording')
+  document.querySelectorAll('[data-scene]').forEach(button=>{
+    const active=button.dataset.scene===scene
+    button.setAttribute('aria-pressed',String(active))
+    if(active)image.alt=button.querySelector('strong').textContent
+  })
+  image.src=playing?'demos/'+scene+'-'+t('zh-Hans','en')+'.gif':'social.png'
+  el('play').textContent=playing?t('停止演示','Stop demo'):t('播放演示','Play demo')
+}
+document.querySelectorAll('[data-scene]').forEach(button=>button.onclick=()=>{
+  scene=button.dataset.scene
+  playing=true
+  walkthrough()
+})
+el('play').onclick=()=>{playing=!playing;walkthrough()}
+function language(){
+  document.documentElement.lang=english?'en':'zh-CN'
+  document.title=t('SwiftFinder — macOS 本地文件搜索','SwiftFinder — Local file search for macOS')
+  el('lang').textContent=t('English','简体中文')
+  document.querySelectorAll('[data-en]').forEach(n=>{n.dataset.zh??=n.textContent;n.textContent=t(n.dataset.zh,n.dataset.en)})
+  walkthrough()
+  q.placeholder=t('搜索演示文件','Search sample files')
+  render()
+}
+el('lang').onclick=()=>{english=!english;language()}
+el('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText(el('cmd').textContent);el('copy').textContent=t('已复制','Copied')}
+  catch{window.getSelection().selectAllChildren(el('cmd'));el('copy').textContent=t('按 ⌘C','Press ⌘C')}
+  setTimeout(()=>el('copy').textContent=t('复制','Copy'),2000)
+}
+english=!navigator.language.startsWith('zh')
+language()
