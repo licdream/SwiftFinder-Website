@@ -17,7 +17,7 @@
 </head>
 <body>
 <header><a class="brand" href="#"><img src="icon.svg" width="37" height="37" alt=""> SwiftFinder</a>
-<nav><a href="#demo" data-en="Demo">体验</a><a href="#walkthrough" data-en="Features">功能</a><a href="#faq" data-en="FAQ">常见问题</a></nav>
+<nav><a href="#demo" data-en="Demo">体验</a><a href="#walkthrough" data-en="Features">功能</a><a href="#compare" data-en="Compare">工具对比</a><a href="#faq" data-en="FAQ">常见问题</a></nav>
 <div class="links"><button id="lang">English</button><a href="https://github.com/licdream/SwiftFinder-Website"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M8 21v-4c-4 2-4-2-6-2m14 6v-3q0-2-1-3c6-1 7-7 4-10q.3-2 0-3l-4 2a12 12 0 0 0-6 0L5 2q-.3 1 0 3c-3 3-2 9 4 10q-1 1-1 2"/></svg>GitHub</a></div></header>
 <main>
 <section class="hero">
@@ -59,6 +59,61 @@
 <article><kbd>⌃ ⌥ Space</kbd><h2 data-en="Choose your shortcut">自定义全局快捷键</h2><p data-en="Pick a key combination in General, or double-tap Control to start searching.">在通用设置里录入顺手的组合键，或双击 Control 呼出搜索。</p></article>
 <article><kbd>Ⅱ</kbd><h2 data-en="Pause indexing">随时暂停索引</h2><p data-en="Keep searching saved results while indexing is paused. Resume to catch up with changes.">暂停后仍能搜索已有结果。恢复时会核对这段时间的文件变动。</p></article>
 <article><kbd>⌘ ,</kbd><h2 data-en="Keep searches local">自己决定搜索范围</h2><p data-en="Choose folders and exclude build output. Your index stays on your Mac. No account needed.">只索引选定的目录，排除不需要的构建产物。索引保存在 Mac 上，无需注册账号。</p></article>
+</section>
+<section id="compare" aria-labelledby="compare-title">
+<h2 id="compare-title" data-en="Which Mac search tool fits your task?">在 Mac 上找文件，选哪个工具？</h2>
+<div class="legend" id="compare-key">
+<span><b class="yes" aria-hidden="true">✓</b><span data-en="Supported">支持</span></span>
+<span><b class="no" aria-hidden="true">✕</b><span data-en="Not built in">未内置</span></span>
+<span data-en="Built-in features only, excluding extensions and workflows.">仅比较内置功能，不含第三方扩展和工作流。</span>
+</div>
+<table aria-labelledby="compare-title" aria-describedby="compare-key compare-notes">
+<thead><tr>
+<th scope="col" data-en="Feature">特性</th>
+<th scope="col"><img src="icon.svg" width="22" height="22" alt="">SwiftFinder</th>
+<th scope="col">Spotlight</th>
+<th scope="col">Raycast</th>
+<th scope="col">Alfred</th>
+<th scope="col">Find Any File</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" data-en="Search by filename">按文件名查找</th>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+</tr>
+<tr><th scope="row" data-en="Attach a search bar to Finder windows">访达窗口自动附加搜索框</th>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+</tr>
+<tr><th scope="row" data-en="Attach a search bar to Open dialogs">文件选择窗口自动附加搜索框</th>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+</tr>
+<tr><th scope="row" data-en="Find files by name without the Spotlight index">无需 Spotlight 索引即可按名称查找</th>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+</tr>
+<tr><th scope="row" data-en="Search document contents">搜索文档正文</th>
+<td class="no"><span aria-hidden="true">✕</span><span class="sr-only" data-en="Not supported">不支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
+</tr>
+</tbody></table>
+<p id="compare-notes" data-en="SwiftFinder needs Accessibility permission to attach its search bar. Raycast’s Content Search must be enabled separately.">SwiftFinder 的窗口搜索框需要辅助功能权限。Raycast 的正文搜索需在设置中开启。</p>
 </section>
 <section id="install">
 <div><h2 data-en="Install on your Mac">在 Mac 上安装</h2>
