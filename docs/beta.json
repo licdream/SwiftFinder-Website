@@ -1,0 +1,14 @@
+[
+  {
+    "tag_name": "0.9.4-beta.50",
+    "draft": false,
+    "prerelease": true,
+    "body": "SwiftFinder 0.9.4 Beta · Build 50 · macOS 13+\n\n### 本次更新\n\n- 修复内测版检查更新时查错仓库的问题，支持识别内测版本号和 Build 号。\n- 「设置 → 关于与更新」显示更新说明。可手动检查，或开启每日自动检查（默认关闭）。\n- 点击下载后，校验 SHA-256 通过才会保存到「下载」并在访达中显示，安装仍需手动完成。\n\n### 如何升级\n\n**0.9.3 及更早的版本请先手动更新一次。** 下载 SwiftFinder-0.9.4-build50-universal.dmg，退出旧版，打开 DMG，将 SwiftFinder 拖入「应用程序」并替换旧版。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建，以保留原有授权。\n\n### DMG SHA-256\n\n`6cfc512742fa9762aa670e6ee7ce3440a0724d705407c8d641b11abf302c301d`\n",
+    "assets": [
+      {
+        "name": "SwiftFinder-0.9.4-build50-universal.dmg",
+        "digest": "sha256:6cfc512742fa9762aa670e6ee7ce3440a0724d705407c8d641b11abf302c301d"
+      }
+    ]
+  }
+]
