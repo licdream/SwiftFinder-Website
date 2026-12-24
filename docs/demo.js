@@ -2,6 +2,11 @@ const el=id=>document.getElementById(id)
 const q=el('query'), tabs=[...document.querySelectorAll('.tabs button')]
 const paths=['Projects/demo-kit/src','Projects/demo-kit/client/src','Projects/demo-kit/server/src','Projects/demo-kit/packages/web/src','Projects/demo-kit/src/main.swift','Projects/demo-kit/client/src/index.html','Projects/demo-kit/server/src/server.js','Projects/demo-kit/packages/web/src/index.ts','Documents/demo-kit src.md','Documents/项目资料','Documents/项目资料/预算.pdf','Documents/项目资料/合同.pdf','Documents/Travel/Photos','Documents/Travel/Photos/Beach.jpg','Documents/Annual Report.pdf']
 const items=paths.map(path=>({path,name:path.split('/').pop(),dir:!path.includes('.')}))
+items.push(
+  {path:'Applications/Google Chrome.app',name:'Google Chrome',dir:false,app:true,aliases:['chrome']},
+  {path:'Applications/DingTalk.app',name:'钉钉',dir:false,app:true,aliases:['dingtalk','dingding','dd']},
+  {path:'Documents/Chrome.pdf',name:'Chrome.pdf',dir:false}
+)
 const historyStack=[]
 let english=false,scope=0,selected=0,results=[]
 const t=(zh,en)=>english?en:zh
@@ -27,7 +32,7 @@ function enter(i){
   selected=i
   if(!item.dir){
     render()
-    el('status').textContent='~/'+item.path
+    el('status').textContent=(item.app?'/':'~/')+item.path
     return
   }
   historyStack.push({item,query:q.value,index:i,scope})
@@ -38,10 +43,15 @@ function enter(i){
 }
 function render(){
   const parent=historyStack.at(-1)?.item.path
-  const words=q.value.trim().toLowerCase().split(/\s+/)
+  const query=q.value.trim().toLowerCase()
+  const appsOnly=query.startsWith('app:')
+  const term=(appsOnly?query.slice(4):query).trim().replace(/^"(.+)"$/, '$1')
+  const words=term.split(/\s+/)
   results=items.filter(item=>{
     if(scope && item.dir!==(scope===1))return false
     if(parent && !item.path.startsWith(parent+'/'))return false
+    if(item.app)return [item.name.toLowerCase(),item.path.split('/').pop().toLowerCase(),...item.aliases].some(name=>name.includes(term))
+    if(appsOnly)return false
     const path=item.path.slice(parent?parent.length+1:0).toLowerCase()
     if(parent && !q.value && path.includes('/'))return false
     let pos=0
@@ -53,7 +63,7 @@ function render(){
       pos=found+w.length
       return found>=0 && (i<words.length-1||item.name.toLowerCase().includes(w))
     })
-  }).sort((a,b)=>Number(b.dir)-Number(a.dir))
+  }).sort((a,b)=>Number(!!b.app)-Number(!!a.app)||Number(b.dir)-Number(a.dir))
   if(selected>=results.length)selected=0
   const crumb=el('crumb')
   crumb.replaceChildren()
@@ -68,10 +78,15 @@ function render(){
     const row=button('',()=>enter(i))
     row.className='row'+(selected===i?' selected':'')
     const icon=document.createElement('i')
-    if(!item.dir)icon.className='file'
+    if(!item.dir)icon.className=item.app?'app':'file'
     const text=document.createElement('span'),name=document.createElement('strong'),sub=document.createElement('small')
     name.textContent=item.name
-    sub.textContent='~/'+item.path.slice(0,item.path.lastIndexOf('/'))
+    if(item.app){
+      const badge=document.createElement('b')
+      badge.textContent='APP'
+      name.append(badge)
+    }
+    sub.textContent=(item.app?'/':'~/')+item.path.slice(0,item.path.lastIndexOf('/'))
     text.append(name,sub)
     row.append(icon,text)
     list.append(row)
