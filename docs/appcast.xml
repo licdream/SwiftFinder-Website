@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SwiftFinder</title>
+        <sparkle:bundleIdentifier>local.swiftfind.mac</sparkle:bundleIdentifier>
+        <item>
+            <title>0.9.6</title>
+            <pubDate>Thu, 24 Dec 2026 17:22:09 +0800</pubDate>
+            <sparkle:version>52</sparkle:version>
+            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>应用内更新</h3>
+<p>从此版起，在「设置 → 关于与更新」检查更新，按提示安装并重新启动。开启自动检查后，还可以选择在后台下载并在退出时安装。</p>
+<p>更新清单和安装包均由 Sparkle 验证签名。</p>
+<h3>In-app updates</h3>
+<p>Open Settings → About &amp; Updates to install future updates and relaunch. Enable automatic checks to opt into background downloads and installation on quit. Sparkle verifies both the feed and the update archive.</p>
+]]></description>
+            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.6-beta.52/SwiftFinder-0.9.6-build52-universal.zip" length="3566885" type="application/octet-stream" sparkle:edSignature="b0ybo735gsaHClV8fgMvabg5HUIYl47iIt9hWjjkiOHcOUpoaL/P63tnpipIMqXbvc5rBybErob1ZL+o3CKBCA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: zDG3o8SWfCQfGojXkZJEpZPkMBrjTKD/aqUYIePw2hU88zETlh8S126ijxMd0rLluGlR/ZDxqbNLPEIwrfhNAA==
+length: 1735
+-->

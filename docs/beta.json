@@ -1,13 +1,13 @@
 [
   {
-    "tag_name": "0.9.5-beta.51",
+    "tag_name": "0.9.6-beta.52",
     "draft": false,
     "prerelease": true,
-    "body": "SwiftFinder 0.9.5 Beta · Build 51 · macOS 13+\n\n### 本次更新\n\n- 支持用应用名、拼音或首字母查找应用。匹配度高的应用优先展示，名称旁带有 APP 标识。\n- 输入 `app:chrome` 只查应用，或输入 `app:` 查看搜索范围内的应用。关闭「设置 → 搜索范围 → 开启应用搜索」后仍可使用此语法。\n- 修复重新唤起搜索框时设置窗口也跟着出现的问题。\n\n### 如何升级\n\n0.9.4 内测版可在「设置 → 关于与更新」检查并下载新版，校验完成后手动安装。**0.9.3 及更早的版本请先手动更新一次。** 下载 SwiftFinder-0.9.5-build51-universal.dmg，退出旧版，打开 DMG，将 SwiftFinder 拖入「应用程序」并替换旧版。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建，以保留原有授权。\n\n### DMG SHA-256\n\n`6fdc497cc5b4a89e4100069e93c48bb1b380ab9ed8668055ece0780d58b2e35f`\n",
+    "body": "SwiftFinder 0.9.6 Beta · Build 52 · macOS 13+\n\n### 本次更新\n\n- 官网内测版接入 Sparkle，后续可在「设置 → 关于与更新」检查、安装更新并重启。\n- 保留已有自动检查偏好。开启自动检查后，可选择自动下载，退出应用时安装。自动安装默认关闭。\n- 更新清单和 ZIP 均验证签名，本机专用签名版与内测版分开升级。\n\n### 如何升级\n\n**0.9.5 及更早的版本请手动安装一次 DMG。** 退出旧版，打开 SwiftFinder-0.9.6-build52-universal.dmg，把应用拖到「应用程序」替换旧版，推出磁盘映像后从「应用程序」启动。ZIP 供更新程序使用。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建，以保留原有授权。\n\n### DMG SHA-256\n\n`99c82d75b162448eadc01bc5b3c5ca10bfa815fb293f774be6e4632112a88e45`\n",
     "assets": [
       {
-        "name": "SwiftFinder-0.9.5-build51-universal.dmg",
-        "digest": "sha256:6fdc497cc5b4a89e4100069e93c48bb1b380ab9ed8668055ece0780d58b2e35f"
+        "name": "SwiftFinder-0.9.6-build52-universal.dmg",
+        "digest": "sha256:99c82d75b162448eadc01bc5b3c5ca10bfa815fb293f774be6e4632112a88e45"
       }
     ]
   }
