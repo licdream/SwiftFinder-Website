@@ -52,7 +52,7 @@ small,.foot,#crumb{color:#727278}
 #status{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:48%}
 .examples{justify-content:center;flex-wrap:wrap;gap:10px;padding:24px 0;font-size:14px;color:#616161}
 .examples button,kbd{font:14px ui-monospace,monospace;background:white;padding:6px 10px;border-radius:7px;border:1px solid #ddd;box-shadow:0 2px #eee}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:6%;padding:80px 3%}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 6%;padding:80px 3%}
 h2{font-size:26px;letter-spacing:-.035em;margin:24px 0 10px}
 #faq{padding:65px 0 100px;display:grid;grid-template-columns:32% 1fr}
 #faq h2{margin:12px 0}
