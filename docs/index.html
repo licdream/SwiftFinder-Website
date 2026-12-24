@@ -16,6 +16,7 @@
 <link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="orbits" aria-hidden="true"></div>
 <header><a class="brand" href="#"><img src="icon.svg" width="37" height="37" alt=""> SwiftFinder</a>
 <nav><a href="#demo" data-en="Demo">体验</a><a href="#walkthrough" data-en="Features">功能</a><a href="#compare" data-en="Compare">工具对比</a><a href="#faq" data-en="FAQ">常见问题</a></nav>
 <div class="links"><button id="lang">English</button><a href="https://github.com/licdream/SwiftFinder-Website"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M8 21v-4c-4 2-4-2-6-2m14 6v-3q0-2-1-3c6-1 7-7 4-10q.3-2 0-3l-4 2a12 12 0 0 0-6 0L5 2q-.3 1 0 3c-3 3-2 9 4 10q-1 1-1 2"/></svg>GitHub</a></div></header>
@@ -25,9 +26,47 @@
 <h1><span data-en="Find files in a few keys">少翻几层，直达文件</span><em>.</em></h1>
 <p data-en="Search by name, pinyin or path. Right in Finder and Open dialogs.">用名称、拼音或路径搜索，在访达和文件选择器里直接找到它。</p>
 <div class="actions"><a class="primary" href="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.2-beta.48/SwiftFinder-0.9.2-build48-universal.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download beta · DMG">下载内测版 · DMG</span></a><a href="#demo" id="try"><span data-en="Try it here">在线体验</span> <span>↓</span></a></div>
-<div class="notice"><span data-en="Universal · 2.5 MB · Not notarized by Apple">通用版 · 2.5 MB · 未经 Apple 公证</span> · <a href="#install" data-en="Install guide">安装指南</a></div>
+<div class="notice"><span data-en="Universal · 2.5 MB · Not notarized by Apple">通用版 · 2.5 MB · 未经 Apple 公证</span> · <a href="https://github.com/licdream/SwiftFinder-Website/releases" data-en="All builds ↗">全部版本 ↗</a></div>
 </section>
 <section id="demo" class="coast">
+<svg class="landscape" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 530" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#77aff1"/><stop offset=".36" stop-color="#c0dffb"/><stop offset=".6" stop-color="#ffdec5"/><stop offset="1" stop-color="#ff994f"/></linearGradient>
+<linearGradient id="sea" x2=".1" y2="1"><stop stop-color="#ffc6a5"/><stop offset=".22" stop-color="#ada7c1"/><stop offset="1" stop-color="#3867ae"/></linearGradient>
+<linearGradient id="ridge" x2=".25" y2="1"><stop stop-color="#8195c5"/><stop offset="1" stop-color="#44489d"/></linearGradient>
+<linearGradient id="land" x2="1" y2=".4"><stop stop-color="#2b2864"/><stop offset=".75" stop-color="#7164bc"/><stop offset="1" stop-color="#ff9d6f"/></linearGradient>
+<linearGradient id="sand" x2=".2" y2="1"><stop stop-color="#ffe6ab"/><stop offset=".24" stop-color="#ff9e64"/><stop offset=".8" stop-color="#eb5148"/><stop offset="1" stop-color="#a93a66"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset="1" stop-color="#ffb273" stop-opacity="0"/></radialGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1200V530H0z"/>
+<g id="sun"><circle fill="url(#glow)" cx="975" cy="208" r="250"/><circle fill="#fff6d8" cx="975" cy="208" r="48"/></g>
+<g class="birds" fill="none" stroke="#424970" stroke-width="1.8" stroke-linecap="round">
+<path d="M76 109q6-2 11 4q3-7 10-8M113 95q5-1 8 3q2-5 8-6M55 86q5 0 8 4q3-6 9-6"/>
+</g>
+<g id="ridgeLayer">
+<path fill="#cbacc0" d="M0 229Q120 166 203 228T424 232L887 291Q997 281 1036 235T1200 135V326H0"/>
+<path fill="url(#ridge)" d="M0 126C104 145 112 253 240 257S378 307 453 322L825 314C937 307 983 253 1082 252Q1138 250 1200 186V367H0"/>
+</g>
+<g id="water">
+<path fill="url(#sea)" d="M0 314H1200V530H0z"/>
+<path fill="#ffdfb2" opacity=".8" d="M844 317H1080L916 323L1067 328L939 335L1008 341L891 345L960 339L872 334L1007 328L914 327L993 320Z"/>
+<g fill="none" stroke="#fff8da" stroke-linecap="round" stroke-width="2">
+<path class="ripple" d="M946 329h43m-63 12h28m18 12h35"/>
+<path class="ripple" d="M984 321h27m-58 16h40m-74 25h45"/>
+</g></g>
+<g id="cliffs">
+<path fill="url(#land)" d="M0 185C79 202 91 293 225 302Q281 305 379 335L0 350ZM1200 234Q1140 300 1009 324L1200 336Z"/>
+<path fill="#272859" d="M0 244Q59 292 182 339L0 350Z"/>
+<path fill="url(#sand)" d="M1200 288C1096 315 1115 368 912 394C730 420 802 496 423 530H1200Z"/>
+<path fill="#cf4053" d="M1200 358Q1091 380 1051 456T790 530H1200Z"/>
+</g>
+<g id="shore">
+<path fill="url(#land)" d="M0 333C84 337 209 429 339 422S572 474 664 530H0Z"/>
+<path fill="#212657" d="M0 384Q117 414 210 472T484 530H0Z"/>
+<path fill="#121c42" d="M0 443Q83 438 206 530H0Z"/>
+<path fill="#532e65" d="M1200 438Q1094 444 968 530H1200Z"/>
+</g>
+</svg>
 <div class="bar"><strong>SwiftFinder</strong><span data-en="File　 Edit　 View">文件　 编辑　 显示</span><b>⌃ ⌥ Space　　9:41</b></div>
 <div class="panel">
 <div class="query"><svg width="27" height="27" viewBox="0 0 32 32"><path d="M25 12A11 11 0 1 1 17 4M22 22L29 29" stroke="#242424" stroke-width="3" fill="none" stroke-linecap="round"/><circle fill="#ff6810" cx="23" cy="6" r="2.9"/></svg>
@@ -43,22 +82,27 @@
 <section id="walkthrough">
 <div class="story">
 <h2 data-en="Search where you work">在当前窗口直接搜索</h2>
-<p data-en="See SwiftFinder with sample files and simulated macOS windows.">使用示例文件和模拟系统窗口，看看 SwiftFinder 的实际搜索界面。</p>
-<div id="scenes" role="group" aria-label="Demos">
-<button data-scene="finder"><strong data-en="Find a project in Finder">在访达切换项目</strong><span data-en="Type studio brand to find Brand in a nested folder.">输入 studio brand，跳过中间目录，直达 Brand。</span></button>
-<button data-scene="picker"><strong data-en="Pick a file for upload">选择要上传的文件</strong><span data-en="Filter PDFs and press Return to locate a contract. You confirm the upload.">搜索 PDF 合同，回车定位文件，最后由你确认上传。</span></button>
-<button data-scene="browse"><strong data-en="Browse by keyboard">逐层浏览文件夹</strong><span data-en="Tab enters a folder. Backspace restores the previous selection.">按 Tab 进入文件夹，退格回到原来的选中项。</span></button>
+<div id="scenes" role="group" aria-label="演示 / Demos">
+<button data-scene="finder" data-en="Finder">访达</button>
+<button data-scene="picker" data-en="Open dialogs">文件选择器</button>
+<button data-scene="browse" data-en="Browse folders">逐层浏览</button>
 </div>
-</div>
+<p id="caption" aria-live="polite"><span data-en="Type studio brand to find Brand in a nested folder.">输入 studio brand，跳过中间目录，直达 Brand。</span>
+<span data-en="Filter PDFs and press Return to locate a contract. You confirm the upload.">搜索 PDF 合同，回车定位文件，最后由你确认上传。</span>
+<span data-en="Tab enters a folder. Backspace restores the previous selection.">按 Tab 进入文件夹，退格回到原来的选中项。</span></p>
 <div class="movie">
-<img id="recording" alt="" width="1000" height="612">
-<button id="play" type="button"></button>
+<video id="recording" muted playsinline loop preload="none" aria-describedby="caption"></video>
+<button id="play" type="button">
+<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#ff6810" stroke-width="2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" transform="rotate(-90 20 20)"/>
+<path class="pause" d="M14 13h4v14h-4zm8 0h4v14h-4z"/><path class="start" d="M16 12l12 8-12 8z"/></svg>
+</button>
+</div>
 </div>
 </section>
 <section id="features" class="features">
-<article><kbd>⌃ ⌥ Space</kbd><h2 data-en="Choose your shortcut">自定义全局快捷键</h2><p data-en="Pick a key combination in General, or double-tap Control to start searching.">在通用设置里录入顺手的组合键，或双击 Control 呼出搜索。</p></article>
-<article><kbd>Ⅱ</kbd><h2 data-en="Pause indexing">随时暂停索引</h2><p data-en="Keep searching saved results while indexing is paused. Resume to catch up with changes.">暂停后仍能搜索已有结果。恢复时会核对这段时间的文件变动。</p></article>
-<article><kbd>⌘ ,</kbd><h2 data-en="Keep searches local">自己决定搜索范围</h2><p data-en="Choose folders and exclude build output. Your index stays on your Mac. No account needed.">只索引选定的目录，排除不需要的构建产物。索引保存在 Mac 上，无需注册账号。</p></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3Z"/></svg><h2 data-en="Choose your shortcut">自定义全局快捷键</h2><p data-en="Pick a key combination in General, or double-tap Control to start searching.">在通用设置里录入顺手的组合键，或双击 Control 呼出搜索。</p></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M10 9v6m4-6v6"/></svg><h2 data-en="Pause indexing">随时暂停索引</h2><p data-en="Keep searching saved results while indexing is paused. Resume to catch up with changes.">暂停后仍能搜索已有结果。恢复时会核对这段时间的文件变动。</p></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18V6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM2 10h20"/></svg><h2 data-en="Keep searches local">自己决定搜索范围</h2><p data-en="Choose folders and exclude build output. Your index stays on your Mac. No account needed.">只索引选定的目录，排除不需要的构建产物。索引保存在 Mac 上，无需注册账号。</p></article>
 </section>
 <section id="compare" aria-labelledby="compare-title">
 <h2 id="compare-title" data-en="Which Mac search tool fits your task?">在 Mac 上找文件，选哪个工具？</h2>
@@ -115,16 +159,6 @@
 </tbody></table>
 <p id="compare-notes" data-en="SwiftFinder needs Accessibility permission to attach its search bar. Raycast’s Content Search must be enabled separately.">SwiftFinder 的窗口搜索框需要辅助功能权限。Raycast 的正文搜索需在设置中开启。</p>
 </section>
-<section id="install">
-<div><h2 data-en="Install on your Mac">在 Mac 上安装</h2>
-<p class="compat">macOS 13+ · Apple Silicon &amp; Intel</p>
-<p data-en="Quit SwiftFinder and open the DMG. Drag SwiftFinder into Applications, eject the disk image and launch the app from Applications.">先退出旧版，打开 DMG，将 SwiftFinder 拖入「应用程序」。推出磁盘映像，再从「应用程序」启动。</p>
-<a href="#setup" data-en="First launch ↘">首次使用 ↘</a>
-<a href="https://github.com/licdream/SwiftFinder-Website/releases" data-en="All builds ↗">全部版本 ↗</a></div>
-<div><h3 data-en="Verify your download">核对下载文件</h3>
-<p data-en="This beta is ad hoc signed and has not been notarized by Apple. macOS may block it. Compare the SHA-256 checksum of your DMG with the value below.">内测版使用临时签名，未经 Apple 公证，macOS 可能阻止打开。请核对 DMG 的 SHA-256 校验值。</p>
-<div class="terminal"><button id="copy" data-en="Copy">复制</button><pre id="cmd">77c000d327765ff2315ecff8eeb715e3effa3d1d09d3de20ab268f95582d1ee4</pre></div></div>
-</section>
 <section id="setup">
 <h2 data-en="First launch">首次使用</h2>
 <ol>
@@ -141,4 +175,5 @@
 </section>
 </main><footer>SwiftFinder · macOS <a href="https://github.com/licdream/SwiftFinder-Website/issues" data-en="Send feedback ↗">反馈问题 ↗</a></footer>
 <script src="demo.js"></script>
+<script src="orbits.js"></script>
 </body></html>

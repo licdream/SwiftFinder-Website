@@ -101,24 +101,83 @@ q.onkeydown=e=>{
   else if(e.key==='Backspace'&&!q.value&&historyStack.length){e.preventDefault();back(historyStack.length-1)}
 }
 el('try').onclick=()=>example('demo-kit src')
-let scene='finder'
-let playing=!window.matchMedia('(prefers-reduced-motion: reduce)').matches
-function walkthrough(){
-  const image=el('recording')
-  document.querySelectorAll('[data-scene]').forEach(button=>{
-    const active=button.dataset.scene===scene
-    button.setAttribute('aria-pressed',String(active))
-    if(active)image.alt=button.querySelector('strong').textContent
-  })
-  image.src=playing?'demos/'+scene+'-'+t('zh-Hans','en')+'.gif':'social.png'
-  el('play').textContent=playing?t('停止演示','Stop demo'):t('播放演示','Play demo')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const scenes=[...document.querySelectorAll('[data-scene]')]
+const movie=el('recording'), play=el('play')
+const ring=play.querySelector('circle')
+let current=0, visible=false, playing=!reduced.matches
+let progressFrame
+function progress(){
+  ring.setAttribute('stroke-dashoffset',1-(movie.currentTime/movie.duration||0))
+  if(!movie.paused)progressFrame=requestAnimationFrame(progress)
 }
-document.querySelectorAll('[data-scene]').forEach(button=>button.onclick=()=>{
-  scene=button.dataset.scene
-  playing=true
+function playbackLabel(){
+  const pause=playing && visible
+  play.dataset.playing=String(pause)
+  play.setAttribute('aria-label',pause?t('暂停演示','Pause demo'):t('播放演示','Play demo'))
+}
+function syncPlayback(){
+  playbackLabel()
+  if(!playing || !visible || document.hidden){movie.pause();return}
+  const src=movie.src
+  movie.play().catch(error=>{
+    if(error.name==='AbortError'||src!==movie.src)return
+    playing=false
+    playbackLabel()
+  })
+}
+movie.onplaying=()=>{cancelAnimationFrame(progressFrame);progress()}
+movie.onpause=()=>cancelAnimationFrame(progressFrame)
+play.onclick=()=>{playing=!playing;syncPlayback()}
+document.addEventListener('visibilitychange',syncPlayback)
+new IntersectionObserver(([entry])=>{
+  visible=entry.intersectionRatio>=.3
+  syncPlayback()
+},{threshold:.3}).observe(movie)
+
+function walkthrough(index=current){
+  const changed=current!==index
+  current=index
+  scenes.forEach((button,i)=>{
+    button.setAttribute('aria-pressed',String(i===current))
+    el('caption').children[i].hidden=i!==current
+  })
+  el('scenes').style.setProperty('--slide',current*100+'%')
+  const base='demos/'+scenes[current].dataset.scene+'-'+t('zh-Hans','en')
+  movie.poster=base+'.jpg'
+  movie.src=base+'.mp4'
+  movie.muted=true
+  movie.setAttribute('aria-label',scenes[current].textContent)
+  ring.setAttribute('stroke-dashoffset','1')
+  if(changed)movie.parentNode.classList.add('changed')
+  syncPlayback()
+}
+movie.onanimationend=()=>movie.parentNode.classList.remove('changed')
+scenes.forEach((button,i)=>button.onclick=()=>{if(current!==i)walkthrough(i)})
+
+const layers=[['sun',22,-68],['ridgeLayer',0,10],['water',0,10],['cliffs',0,24],['shore',0,46]]
+let pending=false
+function updateMotion(){
+  pending=false
+  const coast=el('demo').getBoundingClientRect()
+  const offscreen=coast.bottom<=0 || coast.top>=innerHeight
+  el('demo').classList.toggle('offscreen',offscreen)
+  if(!offscreen || reduced.matches){
+    const amount=reduced.matches?0:Math.min(1,Math.max(0,(innerHeight*.5-coast.top)/innerHeight))
+    for(const [id,x,y] of layers)el(id).style.transform='translate('+x*amount+'px,'+y*amount+'px)'
+  }
+}
+function scheduleMotion(){
+  if(!pending){pending=true;requestAnimationFrame(updateMotion)}
+}
+addEventListener('scroll',scheduleMotion,{passive:true})
+addEventListener('resize',scheduleMotion)
+reduced.addEventListener('change',()=>{
+  playing=!reduced.matches
   walkthrough()
+  scheduleMotion()
 })
-el('play').onclick=()=>{playing=!playing;walkthrough()}
+scheduleMotion()
 function language(){
   document.documentElement.lang=english?'en':'zh-CN'
   document.title=t('SwiftFinder — macOS 本地文件搜索','SwiftFinder — Local file search for macOS')
@@ -129,10 +188,5 @@ function language(){
   render()
 }
 el('lang').onclick=()=>{english=!english;language()}
-el('copy').onclick=async()=>{
-  try{await navigator.clipboard.writeText(el('cmd').textContent);el('copy').textContent=t('已复制','Copied')}
-  catch{window.getSelection().selectAllChildren(el('cmd'));el('copy').textContent=t('按 ⌘C','Press ⌘C')}
-  setTimeout(()=>el('copy').textContent=t('复制','Copy'),2000)
-}
 english=!navigator.language.startsWith('zh')
 language()
