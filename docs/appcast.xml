@@ -5,21 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>SwiftFinder</title>
         <sparkle:bundleIdentifier>local.swiftfind.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.9.8</title>
-            <pubDate>Fri, 25 Dec 2026 14:39:47 +0800</pubDate>
-            <sparkle:version>54</sparkle:version>
-            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+            <title>0.9.9</title>
+            <pubDate>Fri, 25 Dec 2026 16:21:47 +0800</pubDate>
+            <sparkle:version>55</sparkle:version>
+            <sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>修复文件选择器自动定位</h3>
-<p>修复 macOS 27.3 上已授权「所有 App」时，在钉钉等应用的文件选择器中选中结果后仍需手动拖入的问题。现在可以自动进入文件夹或选中文件，最后的打开或上传仍由你确认。</p>
-<p>保留「指定 App」的权限限制。若自动定位受限，仍可拖入结果。</p>
-<h3>File picker navigation</h3>
-<p>Fixes a regression on macOS 27.3 where users with All apps access could still be asked to drag a result into the file picker. SwiftFinder navigates to the folder or selects the file. You confirm opening or uploading. Selected apps access stays limited to approved apps.</p>
+            <description><![CDATA[<h3>在当前窗口定位，或另开访达查看</h3>
+<p>在访达和文件选择器中，按回车进入文件夹或定位文件、应用。按 ⌘↩ 直接在访达打开，跳过定位动画。关闭访达后，继续搜索并按回车，仍会定位到原文件选择器。</p>
+<p>普通搜索的回车提示随选中项切换为「访达中打开」「打开」或「启动」，不再使用 ⌘↩。</p>
+<h3>Finder and file dialog shortcuts</h3>
+<p>Press Return to enter a folder or select a file or app in the current window. Press Command-Return to open the result directly in Finder without waiting. After closing Finder, Return targets your original file dialog again.</p>
+<p>Global search shows what Return will do for each result. Command-Return is unassigned there.</p>
 ]]></description>
-            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.8-beta.54/SwiftFinder-0.9.8-build54-universal.zip" length="3642558" type="application/octet-stream" sparkle:edSignature="kR8EagvyeqZW7ZvKkEIK0r13SBs+8VkQrWY04gYEnfpDpHD05jDZWWlYjRo4+HQPIySh+mS4eQFzSRsLndB5CQ=="></enclosure>
+            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.9-beta.55/SwiftFinder-0.9.9-build55-universal.zip" length="3657232" type="application/octet-stream" sparkle:edSignature="YDnsxr+iwxpMfy3HL+qtrLRQQPBSx8tkPcDniakwyXkM64cJiTzDXZhzQYo4mh8Jv5xp67YUXjLJOL0Okfh1Cg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jkwlFz+fLgKNR1H2m3NRJw6xdoBf8AYHLIFuIB+76ze1SG+9IacGN43si1BCHv8VMCfk/C6bucOZ0NloK5chDA==
-length: 1899
+edSignature: 5J3rLFCKXv91i+idXM7iPvshFvRM4pBoF1bUZy6gw+w2fbXNnXcb36IcfoZkXTs2pV5I6SVOX+g8Zx6s+ic7Bg==
+length: 2003
 -->

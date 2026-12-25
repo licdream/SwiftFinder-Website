@@ -1,13 +1,13 @@
 [
   {
-    "tag_name": "0.9.8-beta.54",
+    "tag_name": "0.9.9-beta.55",
     "draft": false,
     "prerelease": true,
-    "body": "SwiftFinder 0.9.8 Beta · Build 54 · macOS 13+\n\n### 本次更新\n\n- 修复 macOS 27.3 上已经授权「所有 App」，在钉钉等应用中选择文件夹后仍提示手动拖入的问题。修复版已在 macOS 27.3 的钉钉中通过初步测试。\n- 在兼容的文件选择器中，选中文件夹可自动进入，选中文件可自动定位。最后的打开或上传仍由你确认。\n- 保留「指定 App」的权限限制。授权范围缩小时会停止需要更大权限的操作。自动定位失败时仍可拖入结果。\n\n### 如何升级\n\n0.9.6 和 0.9.7 官网内测版可在「设置 → 关于与更新」检查更新，按提示安装并重新启动。\n\n**0.9.5 及更早的版本请手动安装一次 DMG。** 退出旧版，打开 SwiftFinder-0.9.8-build54-universal.dmg，把应用拖到「应用程序」替换旧版，推出磁盘映像后从「应用程序」启动。ZIP 供更新程序使用。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建，以保留原有授权。\n\n### DMG SHA-256\n\n`b1117659851bd41e3c16aaacf64d3c6d6c0a7021983ebeefeba0500062d46830`\n",
+    "body": "SwiftFinder 0.9.9 Beta · Build 55 · macOS 13+\n\n### 本次更新\n\n- 在访达和文件选择器中，回车进入文件夹，或在当前窗口选中文件、应用。快捷键提示和右键菜单跟随选中项变化。\n- 按 ⌘↩ 直接在访达打开，跳过定位动画。若目标目录已打开，访达可能复用该窗口。\n- 修复关闭访达后回到文件选择器，再次按回车却又打开访达的问题。打开或上传仍由你确认。\n- 普通搜索用回车打开文件夹、文件或启动应用，取消 ⌘↩ 快捷键。\n\n### 如何升级\n\n0.9.6 及以上官网内测版可在「设置 → 关于与更新」检查更新，按提示安装并重新启动。\n\n**0.9.5 及更早版本请手动安装一次 DMG。** 退出旧版，打开 SwiftFinder-0.9.9-build55-universal.dmg，将 SwiftFinder 拖入「应用程序」替换旧版，推出磁盘映像后再启动。ZIP 供自动更新使用。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建。\n\n### DMG SHA-256\n\n`5020372c0dcd63d6e1cbd80321fa6faf252f53d422abc35a4c9852590414e687`\n",
     "assets": [
       {
-        "name": "SwiftFinder-0.9.8-build54-universal.dmg",
-        "digest": "sha256:b1117659851bd41e3c16aaacf64d3c6d6c0a7021983ebeefeba0500062d46830"
+        "name": "SwiftFinder-0.9.9-build55-universal.dmg",
+        "digest": "sha256:5020372c0dcd63d6e1cbd80321fa6faf252f53d422abc35a4c9852590414e687"
       }
     ]
   }

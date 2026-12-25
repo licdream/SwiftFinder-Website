@@ -22,10 +22,10 @@
 <div class="links"><button id="lang">English</button><a href="https://github.com/licdream/SwiftFinder-Website"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M8 21v-4c-4 2-4-2-6-2m14 6v-3q0-2-1-3c6-1 7-7 4-10q.3-2 0-3l-4 2a12 12 0 0 0-6 0L5 2q-.3 1 0 3c-3 3-2 9 4 10q-1 1-1 2"/></svg>GitHub</a></div></header>
 <main>
 <section class="hero">
-<div class="eyebrow"><i></i> SwiftFinder 0.9.8 Beta · Build 54 <span> / </span> macOS 13+</div>
+<div class="eyebrow"><i></i> SwiftFinder 0.9.9 Beta · Build 55 <span> / </span> macOS 13+</div>
 <h1><span data-en="Find files in a few keys">少翻几层，直达文件</span><em>.</em></h1>
 <p data-en="Search by name, pinyin or path. Right in Finder and Open dialogs.">用名称、拼音或路径搜索，在访达和文件选择器里直接找到它。</p>
-<div class="actions"><a class="primary" href="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.8-beta.54/SwiftFinder-0.9.8-build54-universal.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download beta · DMG">下载内测版 · DMG</span></a><a href="#demo" id="try"><span data-en="Try it here">在线体验</span> <span>↓</span></a></div>
+<div class="actions"><a class="primary" href="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.9-beta.55/SwiftFinder-0.9.9-build55-universal.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download beta · DMG">下载内测版 · DMG</span></a><a href="#demo" id="try"><span data-en="Try it here">在线体验</span> <span>↓</span></a></div>
 <div class="notice"><span data-en="Universal · 4.7 MB · Not notarized by Apple">通用版 · 4.7 MB · 未经 Apple 公证</span> · <a href="https://github.com/licdream/SwiftFinder-Website/releases" data-en="All builds ↗">全部版本 ↗</a></div>
 </section>
 <section id="demo" class="coast">
@@ -87,8 +87,8 @@
 <button data-scene="picker" data-en="Open dialogs">文件选择器</button>
 <button data-scene="browse" data-en="Browse folders">逐层浏览</button>
 </div>
-<p id="caption" aria-live="polite"><span data-en="Type studio brand to find Brand in a nested folder.">输入 studio brand，跳过中间目录，直达 Brand。</span>
-<span data-en="Filter PDFs and press Return to locate a contract. You confirm the upload.">搜索 PDF 合同，回车定位文件，最后由你确认上传。</span>
+<p id="caption" aria-live="polite"><span data-en="Search for studio brand. Press Return to enter Brand in this window, or ⌘↩ to open it separately.">搜索 studio brand，回车在当前窗口进入 Brand，按 ⌘↩ 另开窗口查看。</span>
+<span data-en="Press Return to select the contract, or ⌘↩ to check it in Finder first. You confirm the upload.">回车选中合同，或按 ⌘↩ 先在访达里查看。回到选择器后，由你确认上传。</span>
 <span data-en="Tab enters a folder. Backspace restores the previous selection.">按 Tab 进入文件夹，退格回到原来的选中项。</span></p>
 <div class="movie">
 <video id="recording" muted playsinline loop preload="none" aria-describedby="caption"></video>
@@ -176,13 +176,14 @@
 <h2 data-en="First launch">首次使用</h2>
 <ol>
 <li><strong data-en="Choose folders">选择目录</strong><p data-en="Select the folders you want to search. Allow access to those folders when prompted.">选择需要检索的目录，按系统提示允许访问。首次索引完成后即可搜索。</p></li>
-<li><strong data-en="Try a search">试着搜一次</strong><p data-en="Press ⌃ ⌥ Space and type a name. Tab enters a folder. Return opens the selection.">按 ⌃ ⌥ 空格，输入名称。按 Tab 进入文件夹，按回车打开选中项。</p></li>
+<li><strong data-en="Try a search">试着搜一次</strong><p data-en="Press ⌃ ⌥ Space and type a name. The Return hint changes with your selection: Open in Finder, Open or Launch.">按 ⌃ ⌥ 空格，输入名称。选中结果后，回车提示会变成「访达中打开」「打开」或「启动」。</p></li>
 <li><strong data-en="Add Finder search">启用访达搜索</strong><p data-en="Enable Finder or Open dialog integration in General, then review access in Settings → Privacy. Skip this for basic search.">在「通用」开启访达或文件选择窗口集成，再到「隐私与权限」查看授权范围。仅用全局搜索可跳过。</p></li>
 </ol></section>
 <section id="faq"><h2 data-en="Questions">常见问题</h2>
 <details><summary data-en="Which file should I download?">应该下载哪个文件？</summary><p data-en="Choose the universal DMG under Assets. The automatically generated source archives contain only website files.">在版本页面的 Assets 中选择通用 DMG。GitHub 自动生成的 Source code 压缩包只包含网站文件。</p></details>
 <details><summary data-en="Why are files or the search bar missing?">为什么搜不到文件或看不到搜索框？</summary><p data-en="Check Search Scope, exclusions and pause status. Diagnostics shows access issues and shortcut conflicts. Rescan after restoring folder access.">先检查搜索范围、排除规则和暂停状态。「诊断与重置」可查看目录访问、辅助功能和快捷键状态。恢复目录权限后请重新扫描。</p></details>
 <details><summary data-en="Which permissions do I need?">需要授予哪些权限？</summary><p data-en="Basic search needs no control over other apps. Window integration is optional. On macOS 27.3 and later, choose Selected apps to limit access or All apps for convenience across compatible file pickers. All apps allows control of your Mac beyond file pickers. Review or revoke grants in System Settings → Privacy &amp; Security.">普通搜索无需控制其他 App。窗口集成默认关闭。macOS 27.3 起，可选「指定 App」限制范围，或选「所有 App」在多个兼容的文件选择器中使用。后者可控制整个 Mac，权限超出文件选择器。你可以在「系统设置 → 隐私与安全性」中调整或撤销授权。</p></details>
+<details><summary data-en="What do Return and ⌘↩ do?">回车和 ⌘↩ 有什么区别？</summary><p data-en="In Finder and file dialogs, Return enters a folder or selects a file or app in the current window. ⌘↩ opens the result directly in Finder, which may reuse an existing window. Close Finder and return to the file dialog to continue selecting files. Global search uses Return only.">在访达和文件选择器里，按回车进入文件夹，或在当前窗口选中文件、应用。按 ⌘↩ 直接在访达中查看，跳过定位动画。如果目标目录已打开，访达可能复用该窗口。关闭访达后，回到原选择器继续搜索，回车仍能定位。普通搜索只用回车。</p></details>
 <details><summary data-en="What leaves my Mac?">我的文件会被上传吗？</summary><p data-en="Search runs locally. Optional update checks contact GitHub without file names or queries. The demo uses sample files.">SwiftFinder 在你的 Mac 上建立索引并完成搜索，不会上传文件名、路径或搜索词。检查更新会连接 GitHub。本页仅使用示例数据，不访问磁盘。</p></details>
 <details><summary data-en="How do updates work?">如何更新？</summary><p data-en="Install the DMG manually once if you have 0.9.5 or earlier. From 0.9.6, open Settings → About &amp; Updates to install updates and relaunch. Enable automatic checks to opt into background downloads and installation on quit. Sparkle verifies the feed and the update package.">0.9.5 及更早版本请手动安装一次新版 DMG。自 0.9.6 起，可在「设置 → 关于与更新」检查更新，按提示安装并重启。开启自动检查后，还可选择后台下载、退出时自动安装。Sparkle 会验证更新清单和安装包的签名。</p></details>
 </section>
