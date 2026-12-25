@@ -93,6 +93,11 @@ function render(){
   })
   if(!results.length)list.append(t('未找到示例，试试下方的搜索词。','No matches. Try an example below.'))
   el('status').textContent=results.length+t(' 项',' results')
+  const item=results[selected]
+  const action=item?.dir?t('访达中打开','Open in Finder'):item?.app?t('启动','Launch'):t('打开','Open')
+  el('status').nextElementSibling.textContent=item
+    ? t('↑ ↓ 选择　 ↵ '+action+'　 ⌫ 返回','↑ ↓ Select　 ↵ '+action+'　 ⌫ Back')
+    : ''
   const row=list.children[selected]
   if(row)list.scrollTop=Math.max(0,row.offsetTop-list.offsetTop-155)
 }
@@ -112,7 +117,7 @@ q.onkeydown=e=>{
     e.preventDefault()
     selected=Math.min(Math.max(0,results.length-1),Math.max(0,selected+(e.key==='ArrowDown'?1:-1)))
     render()
-  }else if(e.key==='Enter')enter(selected)
+  }else if(e.key==='Enter'&&!e.metaKey)enter(selected)
   else if(e.key==='Backspace'&&!q.value&&historyStack.length){e.preventDefault();back(historyStack.length-1)}
 }
 el('try').onclick=()=>example('demo-kit src')
