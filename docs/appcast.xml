@@ -5,21 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>SwiftFinder</title>
         <sparkle:bundleIdentifier>local.swiftfind.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.9.7</title>
-            <pubDate>Fri, 25 Dec 2026 10:07:10 +0800</pubDate>
-            <sparkle:version>53</sparkle:version>
-            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+            <title>0.9.8</title>
+            <pubDate>Fri, 25 Dec 2026 14:39:47 +0800</pubDate>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>隐私与权限</h3>
-<p>新增独立设置页，可检查访达和指定 App 的权限。新用户默认关闭窗口集成，普通搜索无需授权。</p>
-<p>macOS 27.3 及以上首次配置文件选择器时默认推荐「所有 App」，便于跨应用使用。这项系统权限也允许访问敏感数据。只需要部分应用时可选「指定 App」。选择本身不会改变系统权限。新版授权流程已做模拟测试，尚待实机验证。</p>
-<h3>Privacy settings</h3>
-<p>Check Finder and app permissions in Settings → Privacy. Window integration starts off for new users. On macOS 27.3 and later, All apps is preselected for convenience. This grants broad control and access to sensitive data. Choose Selected apps for narrower access. Only macOS can grant access. This flow has been tested in simulation only.</p>
+            <description><![CDATA[<h3>修复文件选择器自动定位</h3>
+<p>修复 macOS 27.3 上已授权「所有 App」时，在钉钉等应用的文件选择器中选中结果后仍需手动拖入的问题。现在可以自动进入文件夹或选中文件，最后的打开或上传仍由你确认。</p>
+<p>保留「指定 App」的权限限制。若自动定位受限，仍可拖入结果。</p>
+<h3>File picker navigation</h3>
+<p>Fixes a regression on macOS 27.3 where users with All apps access could still be asked to drag a result into the file picker. SwiftFinder navigates to the folder or selects the file. You confirm opening or uploading. Selected apps access stays limited to approved apps.</p>
 ]]></description>
-            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.7-beta.53/SwiftFinder-0.9.7-build53-universal.zip" length="3642096" type="application/octet-stream" sparkle:edSignature="MLYRHP2k84qHUK0nVaZWME7c+RTU62bptT6vx9ByBw2Sta07UrM3zBX5bhRe4GG6+0/qE5aO9YgU05dh4HAkCA=="></enclosure>
+            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.8-beta.54/SwiftFinder-0.9.8-build54-universal.zip" length="3642558" type="application/octet-stream" sparkle:edSignature="kR8EagvyeqZW7ZvKkEIK0r13SBs+8VkQrWY04gYEnfpDpHD05jDZWWlYjRo4+HQPIySh+mS4eQFzSRsLndB5CQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D463WFBLPExhzodevHc+Wir/gvYYoIA9F4+/Uoc6f09PH3LYplnF/RK5KzRP/RsuAuAaddcWEAv28iC7IZr+AA==
-length: 2062
+edSignature: jkwlFz+fLgKNR1H2m3NRJw6xdoBf8AYHLIFuIB+76ze1SG+9IacGN43si1BCHv8VMCfk/C6bucOZ0NloK5chDA==
+length: 1899
 -->
