@@ -22,11 +22,11 @@
 <div class="links"><button id="lang">English</button><a href="https://github.com/licdream/SwiftFinder-Website"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M8 21v-4c-4 2-4-2-6-2m14 6v-3q0-2-1-3c6-1 7-7 4-10q.3-2 0-3l-4 2a12 12 0 0 0-6 0L5 2q-.3 1 0 3c-3 3-2 9 4 10q-1 1-1 2"/></svg>GitHub</a></div></header>
 <main>
 <section class="hero">
-<div class="eyebrow"><i></i> SwiftFinder 0.9.6 Beta · Build 52 <span> / </span> macOS 13+</div>
+<div class="eyebrow"><i></i> SwiftFinder 0.9.7 Beta · Build 53 <span> / </span> macOS 13+</div>
 <h1><span data-en="Find files in a few keys">少翻几层，直达文件</span><em>.</em></h1>
 <p data-en="Search by name, pinyin or path. Right in Finder and Open dialogs.">用名称、拼音或路径搜索，在访达和文件选择器里直接找到它。</p>
-<div class="actions"><a class="primary" href="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.6-beta.52/SwiftFinder-0.9.6-build52-universal.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download beta · DMG">下载内测版 · DMG</span></a><a href="#demo" id="try"><span data-en="Try it here">在线体验</span> <span>↓</span></a></div>
-<div class="notice"><span data-en="Universal · 3.6 MB · Not notarized by Apple">通用版 · 3.6 MB · 未经 Apple 公证</span> · <a href="https://github.com/licdream/SwiftFinder-Website/releases" data-en="All builds ↗">全部版本 ↗</a></div>
+<div class="actions"><a class="primary" href="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.7-beta.53/SwiftFinder-0.9.7-build53-universal.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download beta · DMG">下载内测版 · DMG</span></a><a href="#demo" id="try"><span data-en="Try it here">在线体验</span> <span>↓</span></a></div>
+<div class="notice"><span data-en="Universal · 4.7 MB · Not notarized by Apple">通用版 · 4.7 MB · 未经 Apple 公证</span> · <a href="https://github.com/licdream/SwiftFinder-Website/releases" data-en="All builds ↗">全部版本 ↗</a></div>
 </section>
 <section id="demo" class="coast">
 <svg class="landscape" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 530" preserveAspectRatio="xMidYMid slice">
@@ -170,20 +170,20 @@
 <td class="yes"><span aria-hidden="true">✓</span><span class="sr-only" data-en="Supported">支持</span></td>
 </tr>
 </tbody></table>
-<p id="compare-notes" data-en="SwiftFinder requires Accessibility permission for window integration. You confirm the final open or upload. Raycast’s Content Search must be enabled separately.">SwiftFinder 的窗口集成需要辅助功能权限。选中文件后，由你确认打开或上传。Raycast 的正文搜索需在设置中开启。</p>
+<p id="compare-notes" data-en="Window integration needs permission to control the target app. You confirm the final open or upload. Raycast’s Content Search must be enabled separately.">SwiftFinder 的窗口集成需要控制目标 App 的权限。选中文件后，由你确认打开或上传。Raycast 的正文搜索需在设置中开启。</p>
 </section>
 <section id="setup">
 <h2 data-en="First launch">首次使用</h2>
 <ol>
 <li><strong data-en="Choose folders">选择目录</strong><p data-en="Select the folders you want to search. Allow access to those folders when prompted.">选择需要检索的目录，按系统提示允许访问。首次索引完成后即可搜索。</p></li>
 <li><strong data-en="Try a search">试着搜一次</strong><p data-en="Press ⌃ ⌥ Space and type a name. Tab enters a folder. Return opens the selection.">按 ⌃ ⌥ 空格，输入名称。按 Tab 进入文件夹，按回车打开选中项。</p></li>
-<li><strong data-en="Add Finder search">启用访达搜索</strong><p data-en="For Finder and Open dialogs, enable the integrations in General and grant Accessibility. Basic search needs no such permission.">在「通用」开启访达或文件选择窗口集成，再允许辅助功能。仅用全局搜索可跳过。</p></li>
+<li><strong data-en="Add Finder search">启用访达搜索</strong><p data-en="Enable Finder or Open dialog integration in General, then review access in Settings → Privacy. Skip this for basic search.">在「通用」开启访达或文件选择窗口集成，再到「隐私与权限」查看授权范围。仅用全局搜索可跳过。</p></li>
 </ol></section>
 <section id="faq"><h2 data-en="Questions">常见问题</h2>
 <details><summary data-en="Which file should I download?">应该下载哪个文件？</summary><p data-en="Choose the universal DMG under Assets. The automatically generated source archives contain only website files.">在版本页面的 Assets 中选择通用 DMG。GitHub 自动生成的 Source code 压缩包只包含网站文件。</p></details>
 <details><summary data-en="Why are files or the search bar missing?">为什么搜不到文件或看不到搜索框？</summary><p data-en="Check Search Scope, exclusions and pause status. Diagnostics shows access issues and shortcut conflicts. Rescan after restoring folder access.">先检查搜索范围、排除规则和暂停状态。「诊断与重置」可查看目录访问、辅助功能和快捷键状态。恢复目录权限后请重新扫描。</p></details>
-<details><summary data-en="Does SwiftFinder need Accessibility?">一定要授权辅助功能吗？</summary><p data-en="No. Basic search works without it. Only enable it for integrations such as window detection and path entry.">普通搜索不需要。只有识别窗口、自动填入路径等集成功能需要此权限，可以在设置中单独开启。</p></details>
-<details><summary data-en="What leaves my Mac?">我的文件会被上传吗？</summary><p data-en="Search runs locally. Optional update checks contact GitHub without file names or queries. The demo uses sample files.">搜索在本机完成。可选更新检查会连接 GitHub，不发送文件名和搜索词。本页仅使用示例数据，不访问磁盘。</p></details>
+<details><summary data-en="Which permissions do I need?">需要授予哪些权限？</summary><p data-en="Basic search needs no control over other apps. Window integration is optional. On macOS 27.3 and later, choose Selected apps to limit access or All apps for convenience across compatible file pickers. All apps allows control of your Mac beyond file pickers. Review or revoke grants in System Settings → Privacy &amp; Security.">普通搜索无需控制其他 App。窗口集成默认关闭。macOS 27.3 起，可选「指定 App」限制范围，或选「所有 App」在多个兼容的文件选择器中使用。后者可控制整个 Mac，权限超出文件选择器。你可以在「系统设置 → 隐私与安全性」中调整或撤销授权。</p></details>
+<details><summary data-en="What leaves my Mac?">我的文件会被上传吗？</summary><p data-en="Search runs locally. Optional update checks contact GitHub without file names or queries. The demo uses sample files.">SwiftFinder 在你的 Mac 上建立索引并完成搜索，不会上传文件名、路径或搜索词。检查更新会连接 GitHub。本页仅使用示例数据，不访问磁盘。</p></details>
 <details><summary data-en="How do updates work?">如何更新？</summary><p data-en="Install the DMG manually once if you have 0.9.5 or earlier. From 0.9.6, open Settings → About &amp; Updates to install updates and relaunch. Enable automatic checks to opt into background downloads and installation on quit. Sparkle verifies the feed and the update package.">0.9.5 及更早版本请手动安装一次新版 DMG。自 0.9.6 起，可在「设置 → 关于与更新」检查更新，按提示安装并重启。开启自动检查后，还可选择后台下载、退出时自动安装。Sparkle 会验证更新清单和安装包的签名。</p></details>
 </section>
 </main><footer>SwiftFinder · macOS <a href="https://github.com/licdream/SwiftFinder-Website/issues" data-en="Send feedback ↗">反馈问题 ↗</a></footer>

@@ -1,13 +1,13 @@
 [
   {
-    "tag_name": "0.9.6-beta.52",
+    "tag_name": "0.9.7-beta.53",
     "draft": false,
     "prerelease": true,
-    "body": "SwiftFinder 0.9.6 Beta · Build 52 · macOS 13+\n\n### 本次更新\n\n- 官网内测版接入 Sparkle，后续可在「设置 → 关于与更新」检查、安装更新并重启。\n- 保留已有自动检查偏好。开启自动检查后，可选择自动下载，退出应用时安装。自动安装默认关闭。\n- 更新清单和 ZIP 均验证签名，本机专用签名版与内测版分开升级。\n\n### 如何升级\n\n**0.9.5 及更早的版本请手动安装一次 DMG。** 退出旧版，打开 SwiftFinder-0.9.6-build52-universal.dmg，把应用拖到「应用程序」替换旧版，推出磁盘映像后从「应用程序」启动。ZIP 供更新程序使用。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建，以保留原有授权。\n\n### DMG SHA-256\n\n`99c82d75b162448eadc01bc5b3c5ca10bfa815fb293f774be6e4632112a88e45`\n",
+    "body": "SwiftFinder 0.9.7 Beta · Build 53 · macOS 13+\n\n### 本次更新\n\n- 新增「设置 → 隐私与权限」，可检查访达和指定 App 的授权，了解本机索引、搜索历史及网络使用情况。\n- 首次安装默认关闭窗口集成。普通搜索不需要控制其他 App，SwiftFinder 不会上传文件名、路径或搜索词。\n- macOS 27.3 及以上首次配置文件选择器时，默认推荐「所有 App」，可在多个兼容应用中使用。此权限允许控制整个 Mac，建议仅需部分应用时选择「指定 App」。已有的指定授权会保留。新版授权流程已通过模拟测试，尚待 27.3 实机验证。\n\n### 如何升级\n\n0.9.6 官网内测版可在「设置 → 关于与更新」检查更新，按提示安装并重新启动。\n\n**0.9.5 及更早的版本请手动安装一次 DMG。** 退出旧版，打开 SwiftFinder-0.9.7-build53-universal.dmg，把应用拖到「应用程序」替换旧版，推出磁盘映像后从「应用程序」启动。ZIP 供更新程序使用。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建，以保留原有授权。\n\n### DMG SHA-256\n\n`7db6ec91810e693e302d49ad275392c4be900c97bf82b3cdd4918fa3b012102d`\n",
     "assets": [
       {
-        "name": "SwiftFinder-0.9.6-build52-universal.dmg",
-        "digest": "sha256:99c82d75b162448eadc01bc5b3c5ca10bfa815fb293f774be6e4632112a88e45"
+        "name": "SwiftFinder-0.9.7-build53-universal.dmg",
+        "digest": "sha256:7db6ec91810e693e302d49ad275392c4be900c97bf82b3cdd4918fa3b012102d"
       }
     ]
   }

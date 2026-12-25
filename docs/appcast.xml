@@ -5,21 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>SwiftFinder</title>
         <sparkle:bundleIdentifier>local.swiftfind.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.9.6</title>
-            <pubDate>Thu, 24 Dec 2026 17:22:09 +0800</pubDate>
-            <sparkle:version>52</sparkle:version>
-            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <title>0.9.7</title>
+            <pubDate>Fri, 25 Dec 2026 10:07:10 +0800</pubDate>
+            <sparkle:version>53</sparkle:version>
+            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>应用内更新</h3>
-<p>从此版起，在「设置 → 关于与更新」检查更新，按提示安装并重新启动。开启自动检查后，还可以选择在后台下载并在退出时安装。</p>
-<p>更新清单和安装包均由 Sparkle 验证签名。</p>
-<h3>In-app updates</h3>
-<p>Open Settings → About &amp; Updates to install future updates and relaunch. Enable automatic checks to opt into background downloads and installation on quit. Sparkle verifies both the feed and the update archive.</p>
+            <description><![CDATA[<h3>隐私与权限</h3>
+<p>新增独立设置页，可检查访达和指定 App 的权限。新用户默认关闭窗口集成，普通搜索无需授权。</p>
+<p>macOS 27.3 及以上首次配置文件选择器时默认推荐「所有 App」，便于跨应用使用。这项系统权限也允许访问敏感数据。只需要部分应用时可选「指定 App」。选择本身不会改变系统权限。新版授权流程已做模拟测试，尚待实机验证。</p>
+<h3>Privacy settings</h3>
+<p>Check Finder and app permissions in Settings → Privacy. Window integration starts off for new users. On macOS 27.3 and later, All apps is preselected for convenience. This grants broad control and access to sensitive data. Choose Selected apps for narrower access. Only macOS can grant access. This flow has been tested in simulation only.</p>
 ]]></description>
-            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.6-beta.52/SwiftFinder-0.9.6-build52-universal.zip" length="3566885" type="application/octet-stream" sparkle:edSignature="b0ybo735gsaHClV8fgMvabg5HUIYl47iIt9hWjjkiOHcOUpoaL/P63tnpipIMqXbvc5rBybErob1ZL+o3CKBCA=="></enclosure>
+            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.7-beta.53/SwiftFinder-0.9.7-build53-universal.zip" length="3642096" type="application/octet-stream" sparkle:edSignature="MLYRHP2k84qHUK0nVaZWME7c+RTU62bptT6vx9ByBw2Sta07UrM3zBX5bhRe4GG6+0/qE5aO9YgU05dh4HAkCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zDG3o8SWfCQfGojXkZJEpZPkMBrjTKD/aqUYIePw2hU88zETlh8S126ijxMd0rLluGlR/ZDxqbNLPEIwrfhNAA==
-length: 1735
+edSignature: D463WFBLPExhzodevHc+Wir/gvYYoIA9F4+/Uoc6f09PH3LYplnF/RK5KzRP/RsuAuAaddcWEAv28iC7IZr+AA==
+length: 2062
 -->
