@@ -5,22 +5,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>SwiftFinder</title>
         <sparkle:bundleIdentifier>local.swiftfind.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.9.9</title>
-            <pubDate>Fri, 25 Dec 2026 16:21:47 +0800</pubDate>
-            <sparkle:version>55</sparkle:version>
-            <sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
+            <title>0.10.0</title>
+            <pubDate>Sat, 26 Dec 2026 17:44:00 +0800</pubDate>
+            <sparkle:version>56</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>在当前窗口定位，或另开访达查看</h3>
-<p>在访达和文件选择器中，按回车进入文件夹或定位文件、应用。按 ⌘↩ 直接在访达打开，跳过定位动画。关闭访达后，继续搜索并按回车，仍会定位到原文件选择器。</p>
-<p>普通搜索的回车提示随选中项切换为「访达中打开」「打开」或「启动」，不再使用 ⌘↩。</p>
-<h3>Finder and file dialog shortcuts</h3>
-<p>Press Return to enter a folder or select a file or app in the current window. Press Command-Return to open the result directly in Finder without waiting. After closing Finder, Return targets your original file dialog again.</p>
-<p>Global search shows what Return will do for each result. Command-Return is unassigned there.</p>
+            <description><![CDATA[<h3>当前文件夹搜索、多选与快速预览</h3>
+<ul>
+<li>在访达和文件选择器中输入 ./，列出当前层已索引的项目。输入 ./合同 或 ./ ext:pdf 可同时搜索子目录，按 ⇧Tab 保留关键词并返回全局搜索。</li>
+<li>按住 Shift 配合 ↑ 或 ↓ 连续多选，按住 Shift 单击可单独选中或取消选中。选好后可批量拖出或复制路径。</li>
+<li>选中结果后按 → 展开「打开方式」，再按回车使用 Quick Look 预览。搜索时仍可正常输入空格。</li>
+</ul>
+<h3>Current folder search, multi-selection and Quick Look</h3>
+<ul>
+<li>In Finder and file pickers, type ./ to list indexed items in the current folder or ./ ext:pdf to include PDFs in subfolders. Shift-Tab returns to global search.</li>
+<li>Select multiple results with Shift and the arrow keys (↑ or ↓). Shift-click to toggle individual items, then drag the selection or copy its paths.</li>
+<li>Press → and Return to preview a result with Quick Look. Spaces still work in search queries.</li>
+</ul>
 ]]></description>
-            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.9.9-beta.55/SwiftFinder-0.9.9-build55-universal.zip" length="3657232" type="application/octet-stream" sparkle:edSignature="YDnsxr+iwxpMfy3HL+qtrLRQQPBSx8tkPcDniakwyXkM64cJiTzDXZhzQYo4mh8Jv5xp67YUXjLJOL0Okfh1Cg=="></enclosure>
+            <enclosure url="https://github.com/licdream/SwiftFinder-Website/releases/download/0.10.0-beta.56/SwiftFinder-0.10.0-build56-universal.zip" length="3737894" type="application/octet-stream" sparkle:edSignature="LQk/yEyL5gjdo7BcU3Zb2bIxT9TJOOYFuYJSFMrQxpa2s5eqULXa3glH8ak0H9aTnJ1yrYRscxSkFs0Sa7j7BA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5J3rLFCKXv91i+idXM7iPvshFvRM4pBoF1bUZy6gw+w2fbXNnXcb36IcfoZkXTs2pV5I6SVOX+g8Zx6s+ic7Bg==
-length: 2003
+edSignature: iwoYDLRDC2LNDdhqtXuq9Bdl4rIZQ+WMDrXWGqSGMB+uK2NY2X6ih+PY6fKdRPARa/5JEx484qTzqw5st82YCw==
+length: 2277
 -->

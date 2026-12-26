@@ -1,13 +1,13 @@
 [
   {
-    "tag_name": "0.9.9-beta.55",
+    "tag_name": "0.10.0-beta.56",
     "draft": false,
     "prerelease": true,
-    "body": "SwiftFinder 0.9.9 Beta · Build 55 · macOS 13+\n\n### 本次更新\n\n- 在访达和文件选择器中，回车进入文件夹，或在当前窗口选中文件、应用。快捷键提示和右键菜单跟随选中项变化。\n- 按 ⌘↩ 直接在访达打开，跳过定位动画。若目标目录已打开，访达可能复用该窗口。\n- 修复关闭访达后回到文件选择器，再次按回车却又打开访达的问题。打开或上传仍由你确认。\n- 普通搜索用回车打开文件夹、文件或启动应用，取消 ⌘↩ 快捷键。\n\n### 如何升级\n\n0.9.6 及以上官网内测版可在「设置 → 关于与更新」检查更新，按提示安装并重新启动。\n\n**0.9.5 及更早版本请手动安装一次 DMG。** 退出旧版，打开 SwiftFinder-0.9.9-build55-universal.dmg，将 SwiftFinder 拖入「应用程序」替换旧版，推出磁盘映像后再启动。ZIP 供自动更新使用。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建。\n\n### DMG SHA-256\n\n`5020372c0dcd63d6e1cbd80321fa6faf252f53d422abc35a4c9852590414e687`\n",
+    "body": "SwiftFinder 0.10.0 Beta · Build 56 · macOS 13+\n\n### 本次更新\n\n- 在访达和文件选择器中输入 `./`，列出当前层已索引的项目。输入 `./合同` 或 `./ ext:pdf` 可同时搜索子目录，按 ⇧Tab 保留关键词并返回全局搜索。\n- 按住 Shift 配合 ↑ 或 ↓ 连续多选，按住 Shift 单击可单独选中或取消选中。选好后可批量拖出或复制路径。\n- 选中结果后按 → 展开「打开方式」，再按回车使用 Quick Look 预览。搜索时仍可正常输入空格。\n\n### 如何升级\n\n0.9.6 及以上官网内测版可在「设置 → 关于与更新」检查更新，按提示安装并重新启动。\n\n**0.9.5 及更早版本请手动安装一次 DMG。** 退出旧版，打开 SwiftFinder-0.10.0-build56-universal.dmg，将 SwiftFinder 拖入「应用程序」替换旧版，推出磁盘映像后再启动。ZIP 供自动更新使用。\n\nApple Silicon 和 Intel 共用同一个安装包。内测版采用临时签名，未经 Apple 公证，macOS 可能阻止打开。使用本地证书签名的开发者请用原证书重新构建。\n\n### DMG SHA-256\n\n`fbc1aa11f2aaeaf30cc135d85d00428a202f0d8407dc985011d42f2277b7e3d8`",
     "assets": [
       {
-        "name": "SwiftFinder-0.9.9-build55-universal.dmg",
-        "digest": "sha256:5020372c0dcd63d6e1cbd80321fa6faf252f53d422abc35a4c9852590414e687"
+        "name": "SwiftFinder-0.10.0-build56-universal.dmg",
+        "digest": "sha256:fbc1aa11f2aaeaf30cc135d85d00428a202f0d8407dc985011d42f2277b7e3d8"
       }
     ]
   }
